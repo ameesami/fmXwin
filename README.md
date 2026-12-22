@@ -74,12 +74,6 @@ The theme, font size, window size and learned step ids are saved in `%APPDATA%\f
 - fmXwin works offline: no network access and no telemetry.
 - XML with `DOCTYPE` / `ENTITY` declarations is refused.
 
-## Build
-
-```
-build.cmd
-```
-
 This runs the self test, installs PyInstaller (user scope) and writes `dist\fmXwin.exe`.
 
 To run the self test alone: `python fmXwin.py --selftest`.
