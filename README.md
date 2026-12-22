@@ -1,6 +1,5 @@
 # fmXwin
 
-Author: Ameenullah Samiullah · © 2026
 
 Converts FileMaker script steps between **clipboard XML** and **readable plain text**, in both directions, and formats (beautifies) both. It is a single portable file: `fmXwin.exe`, or `fmXwin.py` with Python 3.10+ and nothing else installed.
 
