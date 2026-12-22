@@ -3,6 +3,20 @@
 
 Converts FileMaker script steps between **clipboard XML** and **readable plain text**, in both directions, and formats (beautifies) both. It is a single portable file: `fmXwin.exe`, or `fmXwin.py` with Python 3.10+ and nothing else installed.
 
+## Download
+
+| File | Version | Size | Platform | Download |
+|---|---|---|---|---|
+| **fmXwin.exe** | 1.0.1 | 11.3 MB | Windows 10 / 11 (64-bit) | [⬇ Download fmXwin.exe](https://github.com/ameesami/fmXwin/raw/main/fmXwin.exe) |
+
+- **No installation needed.** Download it and double-click to start. It's a single portable file.
+- **Open a file directly:** drop a `.xml` or `.txt` file onto `fmXwin.exe`.
+- **Windows SmartScreen** may warn about an unknown app, because the exe is not code-signed. Click **More info → Run anyway**.
+- **SHA-256** (to check the file is genuine):
+  `24b19700d5b1113fec90ac576fd3f8c104be4511fab6360c60e845024219cbdf`
+
+  To check it, run this in PowerShell: `Get-FileHash .\fmXwin.exe`
+
 Two panels: **FileMaker XML** on the left, **Plain text** on the right. The icon buttons in the middle do the work, and every button shows a tooltip.
 
 | Button | What it does | Shortcut |
